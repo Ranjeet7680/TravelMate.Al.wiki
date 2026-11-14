@@ -147,3 +147,40 @@ Submit this public Vultr URL on the HackGlobal submission portal before the dead
 | `LLM_API_KEY` | *(Optional)* | API key for external LLM inference |
 | `LLM_MODEL` | `gpt-4o-mini` | Target model for reasoning and planning |
 | `CORS_ORIGINS` | `*` | Allowed CORS origins for web and mobile clients |
+
+---
+
+## 🌐 4. Live HackGlobal 2026 Deployment Details
+
+TravelMate AI is live on Vultr Cloud Compute:
+
+* **Live Demo URL**: [http://65.20.72.238](http://65.20.72.238)
+* **API Health Check**: [http://65.20.72.238/api/health](http://65.20.72.238/api/health)
+* **OpenAPI Interactive Documentation**: [http://65.20.72.238/docs](http://65.20.72.238/docs)
+* **13-Agent Swarm Registry**: [http://65.20.72.238/api/agents](http://65.20.72.238/api/agents)
+
+### Instance Infrastructure
+* **Provider**: Vultr Cloud Compute (High Performance)
+* **Location**: Mumbai, India (APAC)
+* **IP Address**: 65.20.72.238
+* **Specs**: 4 vCPUs, 12,288 MB RAM, 260 GB NVMe
+* **OS**: Ubuntu 26.10 / 24.04 LTS x64
+* **Container**: Docker image 	ravelmate:latest mapping port 80:8000 (serving React 19 Frontend SPA and FastAPI Backend simultaneously)
+
+---
+
+## 🛡️ 5. WireGuard VPN Server Setup (Challenge)
+
+In accordance with the HackGlobal Vultr challenge, a WireGuard VPN server was configured on the instance:
+
+1. **Kernel Forwarding**:
+   `ash
+   sysctl -w net.ipv4.ip_forward=1
+   `
+2. **WireGuard Service**:
+   * Listening on UDP 51820
+   * Virtual subnet: 10.8.0.0/24 (Server 10.8.0.1, Client 10.8.0.2)
+   * NAT Masquerade on enp1s0 via iptables
+   * UFW open: ufw allow 51820/udp
+3. **Client Configuration & QR Code**:
+   * Scannable QR code generated via qrencode for instant import in the WireGuard mobile app.

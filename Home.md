@@ -5,7 +5,16 @@ Welcome to the official technical and design wiki for **TravelMate AI** (`Travel
 
 TravelMate AI is an autonomous, multi-agent virtual travel assistant and copilot designed to eliminate the fragmentation of modern trip planning. By orchestrating a coordinated swarm of **13 specialized AI agents**, the platform replaces dozens of disconnected websites (flights, hotels, visa portals, intercity cabs, itinerary planners, expense trackers) with a unified, conversational, and actionable travel ecosystem.
 
+
+> [!TIP]
+> 🌐 **Live HackGlobal 2026 Production Deployment on Vultr Cloud**:
+> * **Live Web Application**: [http://65.20.72.238](http://65.20.72.238)
+> * **Interactive OpenAPI Docs**: [http://65.20.72.238/docs](http://65.20.72.238/docs)
+> * **Backend Swarm Health**: [http://65.20.72.238/api/health](http://65.20.72.238/api/health)
+> * **Self-Hosted WireGuard VPN**: 65.20.72.238:51820 (UDP)
+
 ---
+
 
 ## 📑 Wiki Navigation Matrix
 
